@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T00:00:57.987693+00:00",
-  "target_date": "2026-12-10",
+  "generated_at": "2026-12-12T00:00:58.598941+00:00",
+  "target_date": "2026-12-11",
   "current": {
-    "close": 30.56,
-    "rsi": 37.08,
-    "rsi_prev": 39.7,
-    "rsi_change": -2.62
+    "close": 33.73,
+    "rsi": 39.56,
+    "rsi_prev": 37.08,
+    "rsi_change": 2.48
   },
   "signal": {
     "label": "약한 매수",
@@ -17,18 +17,13 @@
   "stats_1y": {
     "rsi_max": 88.45,
     "rsi_min": 26.21,
-    "days_below_45": 95,
+    "days_below_45": 96,
     "days_below_35": 23,
     "days_below_30": 5,
     "days_above_70": 35,
     "days_above_75": 14
   },
   "recent_30d": [
-    {
-      "date": "2026-10-29",
-      "close": 102.39,
-      "rsi": 43.34
-    },
     {
       "date": "2026-10-30",
       "close": 77.05,
@@ -173,6 +168,11 @@
       "date": "2026-12-10",
       "close": 30.56,
       "rsi": 37.08
+    },
+    {
+      "date": "2026-12-11",
+      "close": 33.73,
+      "rsi": 39.56
     }
   ]
 }
