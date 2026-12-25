@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T00:01:18.521667+00:00",
-  "target_date": "2026-12-23",
+  "generated_at": "2026-12-25T00:01:00.244167+00:00",
+  "target_date": "2026-12-24",
   "current": {
-    "close": 40.05,
-    "rsi": 45.77,
-    "rsi_prev": 48.81,
-    "rsi_change": -3.05
+    "close": 38.77,
+    "rsi": 45.16,
+    "rsi_prev": 46.11,
+    "rsi_change": -0.94
   },
   "signal": {
     "label": "관망",
@@ -17,23 +17,13 @@
   "stats_1y": {
     "rsi_max": 88.45,
     "rsi_min": 26.21,
-    "days_below_45": 97,
+    "days_below_45": 98,
     "days_below_35": 23,
     "days_below_30": 5,
     "days_above_70": 35,
     "days_above_75": 14
   },
   "recent_30d": [
-    {
-      "date": "2026-11-10",
-      "close": 56.06,
-      "rsi": 34.75
-    },
-    {
-      "date": "2026-11-11",
-      "close": 66.03,
-      "rsi": 40.12
-    },
     {
       "date": "2026-11-12",
       "close": 65.53,
@@ -170,9 +160,19 @@
       "rsi": 48.81
     },
     {
+      "date": "2026-12-22",
+      "close": 38.15,
+      "rsi": 44.51
+    },
+    {
       "date": "2026-12-23",
       "close": 40.05,
-      "rsi": 45.77
+      "rsi": 46.11
+    },
+    {
+      "date": "2026-12-24",
+      "close": 38.77,
+      "rsi": 45.16
     }
   ]
 }
